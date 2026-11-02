@@ -1,0 +1,36 @@
+slug = "aviditas"
+name = "Aviditas"
+preview_gradient = "void-purple"
+
+repository_url = "https://github.com/madLinux7/aviditas-madlink-theme"
+author = "madLinux7"
+license = "AGPL-3.0-or-later"
+
+tags = ["Builtin", "Classic", "Modern", "Tiles"]
+screenshots = ["preview_mobile_iPhone16ProMax.webp", "preview_mobile_full.webp", "preview_wide_1.webp"]
+
+theme_version = 1
+contract_version = 1
+madlink_min_version = "0.1.0"
+
+link_type = "link_tile"
+avatar_customizable = false
+requires_alpine = true
+static_accent = "light"
+
+[summary]
+en = "An image-led tile theme with profile hero and sticky header"
+
+[default_config]
+background = "gradient"
+gradient = "void-purple"
+qr_code = "toggle"
+
+[default_config.font]
+[default_config.font.head]
+family = "geist"
+weight = 700
+
+[default_config.font.body]
+family = "geist"
+weight = 600
